@@ -17,3 +17,5 @@ Repositorio con los 14 ejercicios prácticos de fundamentos de programación y P
 - `Ejercicio10.kt` - Primera clase y creación de objetos (`Usuario`)
 - `Ejercicio11.kt` - Constructores (`ProductoDigital`)
 - `Ejercicio12.kt` - Encapsulamiento (`Bateria`)
+- `Ejercicio13.kt` - Herencia de dispositivos (`Dispositivo`, `Smartphone`, `Tablet`)
+- `Ejercicio14.kt` - Polimorfismo en notificaciones (`Notificacion`)
