@@ -8,3 +8,7 @@ Repositorio con los 14 ejercicios prácticos de fundamentos de programación y P
 - `Ejercicio01.kt` - Información de un usuario (Variables y tipos de datos)
 - `Ejercicio02.kt` - Calculadora de almacenamiento (Operadores y validaciones)
 - `Ejercicio03.kt` - Registro de una compra (Entrada de datos y cálculos)
+- `Ejercicio04.kt` - Validación de acceso (Condicionales `if` / `else`)
+- `Ejercicio05.kt` - Menú de configuración (Estructura `when`)
+- `Ejercicio06.kt` - Control de intentos de inicio de sesión (Ciclo `while`)
+- `Ejercicio07.kt` - Consumo de batería (Ciclo `for` y acumuladores)
