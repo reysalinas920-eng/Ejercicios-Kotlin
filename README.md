@@ -12,3 +12,5 @@ Repositorio con los 14 ejercicios prácticos de fundamentos de programación y P
 - `Ejercicio05.kt` - Menú de configuración (Estructura `when`)
 - `Ejercicio06.kt` - Control de intentos de inicio de sesión (Ciclo `while`)
 - `Ejercicio07.kt` - Consumo de batería (Ciclo `for` y acumuladores)
+- `Ejercicio08.kt` - Calculadora mediante funciones
+- `Ejercicio09.kt` - Validación de información de registro (Funciones booleanas)
