@@ -14,3 +14,6 @@ Repositorio con los 14 ejercicios prácticos de fundamentos de programación y P
 - `Ejercicio07.kt` - Consumo de batería (Ciclo `for` y acumuladores)
 - `Ejercicio08.kt` - Calculadora mediante funciones
 - `Ejercicio09.kt` - Validación de información de registro (Funciones booleanas)
+- `Ejercicio10.kt` - Primera clase y creación de objetos (`Usuario`)
+- `Ejercicio11.kt` - Constructores (`ProductoDigital`)
+- `Ejercicio12.kt` - Encapsulamiento (`Bateria`)
